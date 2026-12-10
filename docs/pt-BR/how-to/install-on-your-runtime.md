@@ -245,11 +245,11 @@ As habilidades são instaladas em `~/.trae/`. O GSD instala habilidades, agentes
 Para desinstalar o GSD Core Nexus mantendo intactos seus arquivos de projeto e preferências:
 
 ```bash
-# Desinstalar de todos os ambientes configurados:
-npx github:carlosatec/gsd-core --all --global --uninstall
-
 # Desinstalar de um ambiente específico:
 npx github:carlosatec/gsd-core --antigravity --global --uninstall
+
+# Desinstalar de todos os 11 runtimes ativos globalmente:
+npx github:carlosatec/gsd-core --claude --antigravity --cline --codex --copilot --cursor --deepseek-harness --kimi-code --opencode --qwen --windsurf --global --uninstall
 ```
 
 ---

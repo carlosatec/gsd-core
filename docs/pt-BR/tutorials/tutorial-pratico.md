@@ -46,7 +46,7 @@ npx github:carlosatec/gsd-core
 
 O instalador interativo guiará você em 3 passos simples:
 1. **Seleção de Idioma (i18n):** O instalador detecta o idioma do sistema e recomenda `1) Português (Brasil)` ou `2) English`. Todos os prompts, menus e logs seguintes serão apresentados no idioma escolhido.
-2. **Seleção de Runtime:** Detecta ou permite escolher seu ambiente (Antigravity `~/.gemini/config`, DeepSeek Harness `~/.dsh`, Claude Code, OpenCode, Codex, Copilot, Cursor, Windsurf, Kimi CLI, Kilo, etc. — 19 runtimes suportados).
+2. **Seleção de Runtime:** Detecta ou permite escolher seu ambiente (Antigravity `~/.gemini/config`, DeepSeek Harness `~/.dsh`, Claude Code, OpenCode, Codex, Copilot, Cursor, Windsurf, Kimi Code, Cline, Qwen Code — 11 runtimes ativos suportados).
 3. **Escopo de Instalação:** Escolha entre **Global** (disponível em todos os projetos) ou **Local** (apenas no projeto atual).
 
 > **Dica — Instalação Direta (One-Liner):** Se preferir rodar sem perguntas no terminal:
@@ -59,11 +59,14 @@ O instalador interativo guiará você em 3 passos simples:
 Para desinstalar o GSD Core Nexus de forma limpa de qualquer ou de todos os runtimes:
 
 ```bash
-# Desinstalar de todos os runtimes globalmente:
-npx github:carlosatec/gsd-core --all --global --uninstall
-
 # Desinstalar de um runtime específico (ex: Antigravity):
 npx github:carlosatec/gsd-core --antigravity --global --uninstall
+
+# Desinstalar de múltiplos runtimes globalmente (ex: Antigravity + Codex):
+npx github:carlosatec/gsd-core --antigravity --codex --global --uninstall
+
+# Desinstalar de todos os 11 runtimes ativos globalmente:
+npx github:carlosatec/gsd-core --claude --antigravity --cline --codex --copilot --cursor --deepseek-harness --kimi-code --opencode --qwen --windsurf --global --uninstall
 
 # Desinstalar instalação local de projeto:
 npx github:carlosatec/gsd-core --claude --local --uninstall
@@ -384,7 +387,7 @@ Acompanhe um fluxo completo de desenvolvimento no GSD:
 | Gerar orientações para a IA | `npm run docs:audit` |
 | Elevar versão do ecossistema | `npm run version:bump <version>` |
 | Verificar sincronização do repo | `npm run version:check` |
-| Desinstalar o GSD com segurança | `npx github:carlosatec/gsd-core --all --global --uninstall` |
+| Desinstalar o GSD com segurança | `npx github:carlosatec/gsd-core --<runtime> --global --uninstall` |
 | Enviar branch / Abrir PR | `/gsd-ship` |
 | Autopilot autônomo | `/gsd-auto` |
 | Modernizar projeto legado | `/gsd-migrate` |

@@ -186,8 +186,11 @@ npx github:carlosatec/gsd-core --antigravity --global --uninstall
 # Desinstalação global no Claude Code
 npx github:carlosatec/gsd-core --claude --global --uninstall
 
-# Desinstalação de todos os runtimes globalmente
-npx github:carlosatec/gsd-core --all --global --uninstall
+# Desinstalação global de múltiplos runtimes (ex.: Antigravity + Codex)
+npx github:carlosatec/gsd-core --antigravity --codex --global --uninstall
+
+# Desinstalação global de todos os 11 runtimes ativos
+npx github:carlosatec/gsd-core --claude --antigravity --cline --codex --copilot --cursor --deepseek-harness --kimi-code --opencode --qwen --windsurf --global --uninstall
 ```
 
 - **Removido:** Hooks de runtime, manifestos de skills, ferramentas GSD de CLI e templates de agentes.

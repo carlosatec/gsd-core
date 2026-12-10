@@ -313,14 +313,14 @@ npx github:carlosatec/gsd-core --antigravity --global --uninstall
 # Desinstalação global no Codex
 npx github:carlosatec/gsd-core --codex --global --uninstall
 
-# Cursor / Windsurf / Kimi / Copilot / Cline / Qwen / DeepSeek / etc.
+# Cursor / Windsurf / Kimi Code / Copilot / Cline / Qwen / DeepSeek / etc.
 npx github:carlosatec/gsd-core --<runtime> --global --uninstall
 
 # Apenas no diretório local do projeto atual
 npx github:carlosatec/gsd-core --local --uninstall
 
-# Desinstalar de todos os ambientes de IA globalmente
-npx github:carlosatec/gsd-core --all --global --uninstall
+# Desinstalar de todos os 11 runtimes ativos globalmente
+npx github:carlosatec/gsd-core --claude --antigravity --cline --codex --copilot --cursor --deepseek-harness --kimi-code --opencode --qwen --windsurf --global --uninstall
 ```
 
 ### Garantias de Remoção vs. Preservação

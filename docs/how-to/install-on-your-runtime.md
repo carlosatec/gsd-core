@@ -508,11 +508,11 @@ The extension registers a `/gsd` command and a `gsd_invoke` tool that dispatch G
 To cleanly uninstall GSD Core Nexus while preserving your project `.planning/` files and user profiles:
 
 ```bash
-# Uninstall from all configured runtimes:
-npx github:carlosatec/gsd-core --all --global --uninstall
-
 # Uninstall from a specific runtime (e.g. Antigravity):
 npx github:carlosatec/gsd-core --antigravity --global --uninstall
+
+# Uninstall from all 11 active runtimes globally:
+npx github:carlosatec/gsd-core --claude --antigravity --cline --codex --copilot --cursor --deepseek-harness --kimi-code --opencode --qwen --windsurf --global --uninstall
 ```
 
 ---
